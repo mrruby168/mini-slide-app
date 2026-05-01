@@ -1,0 +1,24 @@
+{
+  "id": "js-basics-101",
+  "title": "JavaScript Basics",
+  "topic": "code",
+  "slides": [
+    {
+      "type": "title",
+      "content": "JavaScript Basics"
+    },
+    {
+      "type": "bullet",
+      "content": [
+        "Variables: let, const, var",
+        "Functions: declarations & arrows",
+        "Objects & Arrays",
+        "Async / Await"
+      ]
+    },
+    {
+      "type": "code",
+      "content": "const greet = (name) => {\n  return `Hello, ${name}!`;\n};\n\nconsole.log(greet('World'));"
+    }
+  ]
+}

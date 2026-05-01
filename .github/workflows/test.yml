@@ -1,0 +1,46 @@
+name: Test Application
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: |
+          npm install -g http-server
+
+      - name: Validate file structure
+        run: |
+          echo "Checking project structure..."
+          test -f index.html || exit 1
+          test -f app.js || exit 1
+          test -f styles.css || exit 1
+          test -d modules || exit 1
+          test -d ui || exit 1
+          test -d data || exit 1
+          echo "✅ All required files present"
+
+      - name: Check JSON syntax
+        run: |
+          node -e "JSON.parse(require('fs').readFileSync('./data/library.json'))"
+          echo "✅ library.json is valid"
+
+      - name: Start server and test
+        run: |
+          http-server -p 8080 &
+          sleep 2
+          curl -s -o /dev/null -w "%{http_code}" http://localhost:8080 | grep 200
+          echo "✅ Server responds with HTTP 200"

@@ -1,0 +1,122 @@
+{
+  "topics": [
+    {
+      "name": "code",
+      "lessons": [
+        {
+          "id": "js-basics-101",
+          "title": "JavaScript Basics",
+          "topic": "code",
+          "slides": [
+            {
+              "type": "title",
+              "content": "JavaScript Basics"
+            },
+            {
+              "type": "bullet",
+              "content": [
+                "Variables: let, const, var",
+                "Functions: declarations & arrows",
+                "Objects & Arrays",
+                "Async / Await"
+              ]
+            },
+            {
+              "type": "code",
+              "content": "const greet = (name) => {\\n  return `Hello, ${name}!`;\\n};\\n\\nconsole.log(greet('World'));"
+            }
+          ]
+        },
+        {
+          "id": "css-flexbox",
+          "title": "CSS Flexbox Guide",
+          "topic": "code",
+          "slides": [
+            {
+              "type": "title",
+              "content": "CSS Flexbox Layout"
+            },
+            {
+              "type": "bullet",
+              "content": [
+                "display: flex",
+                "justify-content: center",
+                "align-items: center",
+                "flex-direction: row | column"
+              ]
+            },
+            {
+              "type": "code",
+              "content": ".container {\\n  display: flex;\\n  justify-content: center;\\n  align-items: center;\\n  gap: 16px;\\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "math",
+      "lessons": [
+        {
+          "id": "quadratic-equations",
+          "title": "Quadratic Equations",
+          "topic": "math",
+          "slides": [
+            {
+              "type": "title",
+              "content": "Solving Quadratic Equations"
+            },
+            {
+              "type": "bullet",
+              "content": [
+                "Standard form: ax² + bx + c = 0",
+                "Quadratic formula: x = (-b ± √(b²-4ac)) / 2a",
+                "Discriminant determines root types"
+              ]
+            },
+            {
+              "type": "code",
+              "content": "For equation: x² - 5x + 6 = 0\\na = 1, b = -5, c = 6\\n\\nDiscriminant = 25 - 24 = 1\\n\\nx₁ = (5 + 1) / 2 = 3\\nx₂ = (5 - 1) / 2 = 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "chemistry",
+      "lessons": [
+        {
+          "id": "water-molecule",
+          "title": "Water: H₂O",
+          "topic": "chemistry",
+          "slides": [
+            {
+              "type": "title",
+              "content": "Water Molecule Structure"
+            },
+            {
+              "type": "bullet",
+              "content": [
+                "Chemical formula: H₂O",
+                "Two hydrogen atoms bonded to one oxygen",
+                "Bent molecular geometry: 104.5°",
+                "Polar covalent bonds"
+              ]
+            },
+            {
+              "type": "image",
+              "content": {
+                "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Water_molecule_3D.svg/640px-Water_molecule_3D.svg.png",
+                "caption": "3D structure of a water molecule",
+                "alt": "Water molecule 3D diagram"
+              }
+            },
+            {
+              "type": "code",
+              "content": "Properties of Water:\\n• Melting point: 0°C\\n• Boiling point: 100°C\\n• Density: 1 g/cm³ (at 4°C)\\n• Universal solvent"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

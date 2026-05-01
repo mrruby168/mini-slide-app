@@ -1,0 +1,33 @@
+name: Build and Deploy Static Site
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Validate HTML
+        run: |
+          echo "Validating project structure..."
+          test -f index.html && echo "✅ index.html found"
+          test -f app.js && echo "✅ app.js found"
+          test -f styles.css && echo "✅ styles.css found"
+          test -d modules && echo "✅ modules/ found"
+          test -d ui && echo "✅ ui/ found"
+          test -d data && echo "✅ data/ found"
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v3
+        if: github.ref == 'refs/heads/main'
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: .
+          publish_branch: gh-pages
