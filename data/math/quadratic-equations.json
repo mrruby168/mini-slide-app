@@ -1,0 +1,23 @@
+{
+  "id": "quadratic-equations",
+  "title": "Quadratic Equations",
+  "topic": "math",
+  "slides": [
+    {
+      "type": "title",
+      "content": "Solving Quadratic Equations"
+    },
+    {
+      "type": "bullet",
+      "content": [
+        "Standard form: ax\u00b2 + bx + c = 0",
+        "Quadratic formula: x = (-b \u00b1 \u221a(b\u00b2-4ac)) / 2a",
+        "Discriminant determines root types"
+      ]
+    },
+    {
+      "type": "code",
+      "content": "For equation: x\u00b2 - 5x + 6 = 0\na = 1, b = -5, c = 6\n\nDiscriminant = 25 - 24 = 1\n\nx\u2081 = (5 + 1) / 2 = 3\nx\u2082 = (5 - 1) / 2 = 2"
+    }
+  ]
+}

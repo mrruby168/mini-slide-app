@@ -1,0 +1,24 @@
+{
+  "id": "water-molecule",
+  "title": "Water: H\u2082O",
+  "topic": "chemistry",
+  "slides": [
+    {
+      "type": "title",
+      "content": "Water Molecule Structure"
+    },
+    {
+      "type": "bullet",
+      "content": [
+        "Chemical formula: H\u2082O",
+        "Two hydrogen atoms bonded to one oxygen",
+        "Bent molecular geometry: 104.5\u00b0",
+        "Polar covalent bonds"
+      ]
+    },
+    {
+      "type": "code",
+      "content": "Properties of Water:\n\u2022 Melting point: 0\u00b0C\n\u2022 Boiling point: 100\u00b0C\n\u2022 Density: 1 g/cm\u00b3 (at 4\u00b0C)\n\u2022 Universal solvent"
+    }
+  ]
+}
